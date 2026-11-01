@@ -33,4 +33,4 @@ Add the following to your configuration file inside the `platforms` array.
 | --- | :---: | :---: | --- |
 | `devices` | `array` | - |  |
 | `refreshRate` | `number` | - | How often, in seconds, the plugin fetches the latest spa state from the ControlMySpa cloud. Default is 60, minimum is 30. |
-| `logging` | `string` | - | Choose the logging level for the plugin. |
+| `logging` | `string` | `` | None turns off all messages from this plugin. Standard shows normal activity, warnings and errors. Debug adds detailed messages, and is what to use when reporting a problem. Default behaves the same as Standard. |
